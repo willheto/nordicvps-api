@@ -35,7 +35,7 @@ gem "thruster", require: false
 # Use Rack CORS for handling Cross-Origin Resource Sharing (CORS), making cross-origin Ajax possible
 # gem "rack-cors"
 
-gem "bcrypt", "~> 3.1", ">= 3.1.12"
+gem "bcrypt", "~> 3.1"
 gem "jwt"
 
 group :development, :test do
